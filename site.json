@@ -1,0 +1,346 @@
+{
+ "v": 1,
+ "rev": 0,
+ "seq": {
+  "t": 20,
+  "f": 11,
+  "b": 0,
+  "m": 0
+ },
+ "settings": {
+  "wa": "34643337073",
+  "ig": "joikawaink",
+  "email": "joshuacarrieta2000@gmail.com",
+  "currency": "€",
+  "hero": [
+   "img/hero-1.jpg",
+   "img/hero-2.jpg",
+   "img/hero-3.jpg",
+   "img/hero-4.jpg"
+  ],
+  "aboutImg": "img/hero-4.jpg",
+  "location": "Based in Sevilla, Spain",
+  "location_es": "Sevilla, España",
+  "eyebrow": "Costa Rican tattoo artist · Est. 2020",
+  "eyebrow_es": "Tatuador costarricense · Desde 2020",
+  "booking": "Booking open · Limited slots",
+  "booking_es": "Agenda abierta · Cupos limitados",
+  "ticker": "Fineline, Blackwork, Lettering, Neotribal, Dotwork, Realism, Original flash, Hand-drawn",
+  "ticker_es": "Fineline, Blackwork, Lettering, Neotribal, Dotwork, Realismo, Flash original, Hecho a mano",
+  "about": "Costa Rican tattoo artist based in Sevilla, inking since 2020. My work lives between fine-line illustration and blackwork: nature, symbols and the quiet stories people carry on their skin. Every design starts on paper, drawn by hand.",
+  "about_es": "Tatuador costarricense en Sevilla, tatuando desde 2020. Mi trabajo vive entre la ilustración fine-line y el blackwork: naturaleza, símbolos y las historias que la gente lleva en la piel. Cada diseño empieza en papel, dibujado a mano.",
+  "stats": [
+   {
+    "v": "+400",
+    "l": "Pieces inked",
+    "l_es": "Tatuajes hechos"
+   },
+   {
+    "v": "06",
+    "l": "Years inking",
+    "l_es": "Años tatuando"
+   },
+   {
+    "v": "100%",
+    "l": "Hand-drawn flash",
+    "l_es": "Flash a mano"
+   }
+  ],
+  "merchIntro": "Clothing, mirrors and more, made with my original artwork. Pick your size and order on WhatsApp; we arrange delivery in the chat.",
+  "merchIntro_es": "Ropa, espejos y más, hechos con mis diseños originales. Elige tu talla y pide por WhatsApp; la entrega la coordinamos en el chat.",
+  "fbIntro": "Every drawing in this flashbook is an original design I drew by hand, in black and white, on paper. None of them are copied from the internet or from other artists. Want one on your skin? Ask me on WhatsApp.",
+  "fbIntro_es": "Cada dibujo de este flashbook es un diseño original que dibujé a mano, en blanco y negro, sobre papel. Ninguno está copiado de internet ni de otros artistas. ¿Quieres uno en tu piel? Escríbeme por WhatsApp."
+ },
+ "tattoos": [
+  {
+   "id": "t1",
+   "img": "t1.jpg",
+   "name": "Lettering",
+   "place": "Waist",
+   "styles": [
+    "Lettering"
+   ]
+  },
+  {
+   "id": "t2",
+   "img": "t2.jpg",
+   "name": "Lettering",
+   "place": "Left Arm",
+   "styles": [
+    "Lettering"
+   ]
+  },
+  {
+   "id": "t3",
+   "img": "t3.jpg",
+   "name": "Lettering",
+   "place": "Left Arm",
+   "styles": [
+    "Lettering"
+   ]
+  },
+  {
+   "id": "t4",
+   "img": "t4.jpg",
+   "name": "Lettering",
+   "place": "Hand",
+   "styles": [
+    "Lettering"
+   ]
+  },
+  {
+   "id": "t5",
+   "img": "t5.jpg",
+   "name": "Color Ghost",
+   "place": "Left Arm",
+   "styles": [
+    "Fineline"
+   ]
+  },
+  {
+   "id": "t6",
+   "img": "t6.jpg",
+   "name": "Neotribal",
+   "place": "Waist, Left Side",
+   "styles": [
+    "Neotribal"
+   ]
+  },
+  {
+   "id": "t7",
+   "img": "t7.jpg",
+   "name": "Neotribal",
+   "place": "Right Hand",
+   "styles": [
+    "Neotribal"
+   ]
+  },
+  {
+   "id": "t8",
+   "img": "t8.jpg",
+   "name": "Blackwork Tiger",
+   "place": "",
+   "styles": [
+    "Blackwork",
+    "Dotwork"
+   ]
+  },
+  {
+   "id": "t9",
+   "img": "t9.jpg",
+   "name": "Blackwork",
+   "place": "Left Arm",
+   "styles": [
+    "Blackwork"
+   ]
+  },
+  {
+   "id": "t10",
+   "img": "t10.jpg",
+   "name": "Blackwork",
+   "place": "Left Arm",
+   "styles": [
+    "Fineline",
+    "Blackwork",
+    "Realism"
+   ]
+  },
+  {
+   "id": "t11",
+   "img": "t11.jpg",
+   "name": "Lettering",
+   "place": "Left Arm",
+   "styles": [
+    "Lettering"
+   ]
+  },
+  {
+   "id": "t12",
+   "img": "t12.jpg",
+   "name": "Butterfly Blackwork",
+   "place": "Back",
+   "styles": [
+    "Blackwork"
+   ]
+  },
+  {
+   "id": "t13",
+   "img": "t13.jpg",
+   "name": "Scale (Cybersigilism)",
+   "place": "Right Arm",
+   "styles": [
+    "Blackwork"
+   ]
+  },
+  {
+   "id": "t14",
+   "img": "t14.jpg",
+   "name": "Blackwork",
+   "place": "Hand",
+   "styles": [
+    "Neotribal",
+    "Blackwork"
+   ]
+  },
+  {
+   "id": "t15",
+   "img": "t15.jpg",
+   "name": "Lettering",
+   "place": "Shin",
+   "styles": [
+    "Lettering"
+   ]
+  },
+  {
+   "id": "t16",
+   "img": "t16.jpg",
+   "name": "Suminagashi",
+   "place": "Left Ear",
+   "styles": [
+    "Neotribal"
+   ]
+  },
+  {
+   "id": "t17",
+   "img": "t17.jpg",
+   "name": "Japanese Style",
+   "place": "Left Arm",
+   "styles": [
+    "Blackwork"
+   ]
+  },
+  {
+   "id": "t18",
+   "img": "t18.jpg",
+   "name": "Micro-realism",
+   "place": "Right Arm",
+   "styles": [
+    "Lettering",
+    "Fineline"
+   ]
+  },
+  {
+   "id": "t19",
+   "img": "t19.jpg",
+   "name": "Blackwork",
+   "place": "Right Shoulder",
+   "styles": [
+    "Blackwork",
+    "Fineline"
+   ]
+  },
+  {
+   "id": "t20",
+   "img": "t20.jpg",
+   "name": "Freehand",
+   "place": "Right Hand",
+   "styles": [
+    "Fineline",
+    "Blackwork"
+   ]
+  }
+ ],
+ "flashes": [
+  {
+   "id": "f1",
+   "img": "f1.jpg",
+   "name": "Trippy Eye",
+   "price": 120,
+   "size": "10–15 cm",
+   "desc": "Dotwork eye.",
+   "status": "open"
+  },
+  {
+   "id": "f2",
+   "img": "f2.jpg",
+   "name": "Wave Heart",
+   "price": 60,
+   "size": "5–10 cm",
+   "desc": "Bold zebra-stripe heart. Forearm or chest.",
+   "status": "open"
+  },
+  {
+   "id": "f3",
+   "img": "f3.jpg",
+   "name": "Crossed Antlers",
+   "price": 100,
+   "size": "6–8 cm",
+   "desc": "Dotwork crossed antlers. Wrist, ribs or back of the arm.",
+   "status": "open"
+  },
+  {
+   "id": "f4",
+   "img": "f4.jpg",
+   "name": "Horned Spirit",
+   "price": 200,
+   "size": "15–20 cm",
+   "desc": "Halftone winged figure. Thigh, back or torso piece.",
+   "status": "open"
+  },
+  {
+   "id": "f5",
+   "img": "f5.jpg",
+   "name": "Halftone Cipher",
+   "price": 150,
+   "size": "10–12 cm",
+   "desc": "Halftone dot grid forming a cipher. Best on a flat area.",
+   "status": "open"
+  },
+  {
+   "id": "f6",
+   "img": "f6.jpg",
+   "name": "",
+   "price": 80,
+   "size": "",
+   "desc": "",
+   "status": "open"
+  },
+  {
+   "id": "f7",
+   "img": "f7.jpg",
+   "name": "",
+   "price": 80,
+   "size": "",
+   "desc": "",
+   "status": "open"
+  },
+  {
+   "id": "f8",
+   "img": "f8.jpg",
+   "name": "Shaved Eye",
+   "price": 80,
+   "size": "6–10 cm",
+   "desc": "Eye with a razor, halftone effect.",
+   "status": "open"
+  },
+  {
+   "id": "f9",
+   "img": "f9.jpg",
+   "name": "Inknorant Cat",
+   "price": 70,
+   "size": "6–10 cm",
+   "desc": "Ignorant tattoo style.",
+   "status": "open"
+  },
+  {
+   "id": "f10",
+   "img": "f10.jpg",
+   "name": "",
+   "price": 120,
+   "size": "",
+   "desc": "",
+   "status": "open"
+  },
+  {
+   "id": "f11",
+   "img": "f11.jpg",
+   "name": "The Falling Angel Claiming His Crown",
+   "price": 150,
+   "size": "15–20 cm",
+   "desc": "The fallen angel claiming his crown.",
+   "status": "open"
+  }
+ ],
+ "flashbook": [],
+ "merch": []
+}
