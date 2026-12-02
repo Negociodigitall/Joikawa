@@ -1,10 +1,10 @@
 {
- "v": 1,
- "rev": 0,
+ "v": 2,
+ "rev": 1,
  "seq": {
   "t": 20,
   "f": 11,
-  "b": 0,
+  "b": 1,
   "m": 0
  },
  "settings": {
@@ -13,12 +13,12 @@
   "email": "joshuacarrieta2000@gmail.com",
   "currency": "€",
   "hero": [
-   "img/hero-1.jpg",
-   "img/hero-2.jpg",
-   "img/hero-3.jpg",
-   "img/hero-4.jpg"
+   "hero-1.jpg",
+   "hero-2.jpg",
+   "hero-3.jpg",
+   "hero-4.jpg"
   ],
-  "aboutImg": "img/hero-4.jpg",
+  "aboutImg": "hero-4.jpg",
   "location": "Based in Sevilla, Spain",
   "location_es": "Sevilla, España",
   "eyebrow": "Costa Rican tattoo artist · Est. 2020",
@@ -341,6 +341,12 @@
    "status": "open"
   }
  ],
- "flashbook": [],
+ "flashbook": [
+  {
+   "id": "b1",
+   "img": "img/flashbook-b1-um2ipy.jpg",
+   "name": "Dragon"
+  }
+ ],
  "merch": []
 }
