@@ -1,8 +1,8 @@
 {
  "v": 2,
- "rev": 15,
+ "rev": 16,
  "seq": {
-  "t": 28,
+  "t": 29,
   "f": 11,
   "b": 1,
   "m": 0
@@ -52,6 +52,15 @@
   "fbIntro_es": "Cada dibujo de este flashbook es un diseño original que dibujé a mano, en blanco y negro, sobre papel. Ninguno está copiado de internet ni de otros artistas. ¿Quieres uno en tu piel? Escríbeme por WhatsApp."
  },
  "tattoos": [
+  {
+   "id": "t29",
+   "name": "Star",
+   "place": "Chest",
+   "styles": [
+    "Fineline"
+   ],
+   "img": "img/tattoo-t29-xpktve.jpg"
+  },
   {
    "id": "t28",
    "name": "Freehand Flower",
