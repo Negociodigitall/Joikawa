@@ -1,9 +1,9 @@
 {
  "v": 2,
- "rev": 32,
+ "rev": 33,
  "seq": {
   "t": 35,
-  "f": 11,
+  "f": 12,
   "b": 1,
   "m": 0
  },
@@ -400,6 +400,15 @@
   }
  ],
  "flashes": [
+  {
+   "id": "f12",
+   "name": "Fallout boy",
+   "price": 100,
+   "size": "5x5",
+   "desc": "Blackwork",
+   "status": "open",
+   "img": "img/flash-f12-022epp.jpg"
+  },
   {
    "id": "f1",
    "img": "f1.jpg",
