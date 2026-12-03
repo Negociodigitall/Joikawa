@@ -1,8 +1,8 @@
 {
  "v": 2,
- "rev": 9,
+ "rev": 10,
  "seq": {
-  "t": 22,
+  "t": 23,
   "f": 11,
   "b": 1,
   "m": 0
@@ -52,6 +52,16 @@
   "fbIntro_es": "Cada dibujo de este flashbook es un diseño original que dibujé a mano, en blanco y negro, sobre papel. Ninguno está copiado de internet ni de otros artistas. ¿Quieres uno en tu piel? Escríbeme por WhatsApp."
  },
  "tattoos": [
+  {
+   "id": "t23",
+   "name": "Resiliencia",
+   "place": "Face",
+   "styles": [
+    "Fineline",
+    "Lettering"
+   ],
+   "img": "img/tattoo-t23-cmqpl5.jpg"
+  },
   {
    "id": "t22",
    "name": "Kanji",
