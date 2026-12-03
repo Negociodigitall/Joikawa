@@ -1,11 +1,11 @@
 {
  "v": 2,
- "rev": 35,
+ "rev": 36,
  "seq": {
   "t": 35,
   "f": 12,
   "b": 13,
-  "m": 0
+  "m": 1
  },
  "settings": {
   "wa": "34643337073",
@@ -551,5 +551,18 @@
    "name": "Dragon"
   }
  ],
- "merch": []
+ "merch": [
+  {
+   "id": "m1",
+   "name": "Joikawa Hoodie",
+   "price": 45,
+   "sizes": [],
+   "desc": "Oversized black hoodie with unique design front and back",
+   "status": "available",
+   "imgs": [
+    "img/merch-m1-kxnj5m.jpg",
+    "img/merch-m1-tkzqcf.jpg"
+   ]
+  }
+ ]
 }
