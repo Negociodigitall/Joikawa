@@ -1,6 +1,6 @@
 {
  "v": 2,
- "rev": 34,
+ "rev": 35,
  "seq": {
   "t": 35,
   "f": 12,
@@ -10,15 +10,17 @@
  "settings": {
   "wa": "34643337073",
   "ig": "joikawaink",
-  "email": "joshuacarrieta2000@gmail.com",
+  "email": "joshuaarrieta2000@gmail.com",
   "currency": "€",
   "hero": [
    "hero-1.jpg",
    "hero-2.jpg",
    "hero-3.jpg",
-   "hero-4.jpg"
+   "hero-4.jpg",
+   "img/hero-jryxii.jpg",
+   "img/hero-02cv7f.jpg"
   ],
-  "aboutImg": "hero-4.jpg",
+  "aboutImg": "img/about-faop0h.jpg",
   "location": "Based in Sevilla, Spain",
   "location_es": "Sevilla, España",
   "eyebrow": "Costa Rican tattoo artist · Est. 2020",
@@ -31,7 +33,7 @@
   "about_es": "Tatuador costarricense en Sevilla, tatuando desde 2020. Mi trabajo vive entre la ilustración fine-line y el blackwork: naturaleza, símbolos y las historias que la gente lleva en la piel. Cada diseño empieza en papel, dibujado a mano.",
   "stats": [
    {
-    "v": "+400",
+    "v": "+800",
     "l": "Pieces inked",
     "l_es": "Tatuajes hechos"
    },
