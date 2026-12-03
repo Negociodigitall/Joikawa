@@ -1,8 +1,8 @@
 {
  "v": 2,
- "rev": 6,
+ "rev": 7,
  "seq": {
-  "t": 20,
+  "t": 21,
   "f": 11,
   "b": 1,
   "m": 0
@@ -52,6 +52,16 @@
   "fbIntro_es": "Cada dibujo de este flashbook es un diseño original que dibujé a mano, en blanco y negro, sobre papel. Ninguno está copiado de internet ni de otros artistas. ¿Quieres uno en tu piel? Escríbeme por WhatsApp."
  },
  "tattoos": [
+  {
+   "id": "t21",
+   "name": "Scales",
+   "place": "Left Arm",
+   "styles": [
+    "Traditional",
+    "Japanese"
+   ],
+   "img": "img/tattoo-t21-vgz6zb.jpg"
+  },
   {
    "id": "t1",
    "img": "t1.jpg",
