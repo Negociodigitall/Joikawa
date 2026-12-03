@@ -1,6 +1,6 @@
 {
  "v": 2,
- "rev": 22,
+ "rev": 23,
  "seq": {
   "t": 32,
   "f": 11,
@@ -304,13 +304,14 @@
   },
   {
    "id": "t14",
-   "img": "t14.jpg",
    "name": "Blackwork",
    "place": "Hand",
    "styles": [
-    "Neotribal",
-    "Blackwork"
-   ]
+    "Blackwork",
+    "Gothic",
+    "Fineline"
+   ],
+   "img": "t14.jpg"
   },
   {
    "id": "t15",
