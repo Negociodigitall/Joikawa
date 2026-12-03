@@ -1,8 +1,8 @@
 {
  "v": 2,
- "rev": 53,
+ "rev": 54,
  "seq": {
-  "t": 48,
+  "t": 49,
   "f": 12,
   "b": 13,
   "m": 2
@@ -54,6 +54,16 @@
   "fbIntro_es": "Cada dibujo de este flashbook es un diseño original que dibujé a mano, en blanco y negro, sobre papel. Ninguno está copiado de internet ni de otros artistas. ¿Quieres uno en tu piel? Escríbeme por WhatsApp."
  },
  "tattoos": [
+  {
+   "id": "t49",
+   "name": "Butterflies",
+   "place": "Hips",
+   "styles": [
+    "Color",
+    "Fineline"
+   ],
+   "img": "img/tattoo-t49-nt00lb.jpg"
+  },
   {
    "id": "t48",
    "name": "Bojack",
