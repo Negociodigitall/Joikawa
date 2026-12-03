@@ -1,6 +1,6 @@
 {
  "v": 2,
- "rev": 28,
+ "rev": 29,
  "seq": {
   "t": 35,
   "f": 11,
@@ -443,15 +443,6 @@
    "price": 150,
    "size": "10–12 cm",
    "desc": "Halftone dot grid forming a cipher. Best on a flat area.",
-   "status": "open"
-  },
-  {
-   "id": "f6",
-   "img": "f6.jpg",
-   "name": "",
-   "price": 80,
-   "size": "",
-   "desc": "",
    "status": "open"
   },
   {
