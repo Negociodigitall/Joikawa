@@ -1,6 +1,6 @@
 {
  "v": 2,
- "rev": 44,
+ "rev": 45,
  "seq": {
   "t": 41,
   "f": 12,
@@ -55,16 +55,6 @@
  },
  "tattoos": [
   {
-   "id": "t41",
-   "name": "Creation of Kittens",
-   "place": "Left and Right arm",
-   "styles": [
-    "Fineline",
-    "Illustrative"
-   ],
-   "img": "img/tattoo-t41-hpmaza.jpg"
-  },
-  {
    "id": "t40",
    "name": "John Q",
    "place": "Left Arm",
@@ -73,6 +63,16 @@
     "Fineline"
    ],
    "img": "img/tattoo-t40-004tkm.jpg"
+  },
+  {
+   "id": "t41",
+   "name": "Creation of Kittens",
+   "place": "Left and Right arm",
+   "styles": [
+    "Fineline",
+    "Illustrative"
+   ],
+   "img": "img/tattoo-t41-hpmaza.jpg"
   },
   {
    "id": "t39",
