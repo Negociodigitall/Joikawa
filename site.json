@@ -1,6 +1,6 @@
 {
  "v": 2,
- "rev": 8,
+ "rev": 9,
  "seq": {
   "t": 22,
   "f": 11,
@@ -58,7 +58,9 @@
    "place": "Chest",
    "styles": [
     "Fineline",
-    "Japanese"
+    "Japanese",
+    "Lettering",
+    "Traditional"
    ],
    "img": "img/tattoo-t22-tnwjjl.jpg"
   },
