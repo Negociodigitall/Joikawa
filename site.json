@@ -1,6 +1,6 @@
 {
  "v": 2,
- "rev": 27,
+ "rev": 28,
  "seq": {
   "t": 35,
   "f": 11,
@@ -71,9 +71,10 @@
     "cybersigilism",
     "Fineline",
     "Color",
-    "Gothic"
+    "Gothic",
+    "Ornamental"
    ],
-   "img": "img/tattoo-t34-h9krws.jpg"
+   "img": "img/tattoo-t34-wv11zq.jpg"
   },
   {
    "id": "t33",
