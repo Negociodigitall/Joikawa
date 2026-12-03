@@ -1,8 +1,8 @@
 {
  "v": 2,
- "rev": 37,
+ "rev": 38,
  "seq": {
-  "t": 35,
+  "t": 36,
   "f": 12,
   "b": 13,
   "m": 2
@@ -54,6 +54,16 @@
   "fbIntro_es": "Cada dibujo de este flashbook es un diseño original que dibujé a mano, en blanco y negro, sobre papel. Ninguno está copiado de internet ni de otros artistas. ¿Quieres uno en tu piel? Escríbeme por WhatsApp."
  },
  "tattoos": [
+  {
+   "id": "t36",
+   "name": "Black rose",
+   "place": "Right Ankle",
+   "styles": [
+    "Blackwork",
+    "Gothic"
+   ],
+   "img": "img/tattoo-t36-00axy2.jpg"
+  },
   {
    "id": "t35",
    "name": "Ornament",
