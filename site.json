@@ -1,8 +1,8 @@
 {
  "v": 2,
- "rev": 46,
+ "rev": 47,
  "seq": {
-  "t": 41,
+  "t": 42,
   "f": 12,
   "b": 13,
   "m": 2
@@ -54,6 +54,17 @@
   "fbIntro_es": "Cada dibujo de este flashbook es un diseño original que dibujé a mano, en blanco y negro, sobre papel. Ninguno está copiado de internet ni de otros artistas. ¿Quieres uno en tu piel? Escríbeme por WhatsApp."
  },
  "tattoos": [
+  {
+   "id": "t42",
+   "name": "Medieval Club",
+   "place": "Left Hand",
+   "styles": [
+    "Fineline",
+    "Blackwork",
+    "Gothic"
+   ],
+   "img": "img/tattoo-t42-kp30gt.jpg"
+  },
   {
    "id": "t40",
    "name": "John Q",
