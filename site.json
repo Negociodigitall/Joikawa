@@ -1,6 +1,6 @@
 {
  "v": 2,
- "rev": 45,
+ "rev": 46,
  "seq": {
   "t": 41,
   "f": 12,
@@ -65,16 +65,6 @@
    "img": "img/tattoo-t40-004tkm.jpg"
   },
   {
-   "id": "t41",
-   "name": "Creation of Kittens",
-   "place": "Left and Right arm",
-   "styles": [
-    "Fineline",
-    "Illustrative"
-   ],
-   "img": "img/tattoo-t41-hpmaza.jpg"
-  },
-  {
    "id": "t39",
    "name": "Wooden Grave",
    "place": "Chest",
@@ -83,6 +73,16 @@
     "Realism"
    ],
    "img": "img/tattoo-t39-bxe58o.jpg"
+  },
+  {
+   "id": "t41",
+   "name": "Creation of Kittens",
+   "place": "Left and Right arm",
+   "styles": [
+    "Fineline",
+    "Illustrative"
+   ],
+   "img": "img/tattoo-t41-hpmaza.jpg"
   },
   {
    "id": "t38",
