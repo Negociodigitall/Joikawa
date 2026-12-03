@@ -1,8 +1,8 @@
 {
  "v": 2,
- "rev": 18,
+ "rev": 19,
  "seq": {
-  "t": 31,
+  "t": 32,
   "f": 11,
   "b": 1,
   "m": 0
@@ -52,6 +52,16 @@
   "fbIntro_es": "Cada dibujo de este flashbook es un diseño original que dibujé a mano, en blanco y negro, sobre papel. Ninguno está copiado de internet ni de otros artistas. ¿Quieres uno en tu piel? Escríbeme por WhatsApp."
  },
  "tattoos": [
+  {
+   "id": "t32",
+   "name": "Church",
+   "place": "Left Leg",
+   "styles": [
+    "Blackwork",
+    "Neotribal"
+   ],
+   "img": "img/tattoo-t32-l6vz8l.jpg"
+  },
   {
    "id": "t31",
    "name": "Owls",
