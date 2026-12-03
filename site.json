@@ -1,6 +1,6 @@
 {
  "v": 2,
- "rev": 23,
+ "rev": 24,
  "seq": {
   "t": 32,
   "f": 11,
@@ -334,13 +334,15 @@
   },
   {
    "id": "t18",
-   "img": "t18.jpg",
    "name": "Micro-realism",
    "place": "Right Arm",
    "styles": [
     "Lettering",
-    "Fineline"
-   ]
+    "Realism",
+    "Blackwork",
+    "Color"
+   ],
+   "img": "t18.jpg"
   },
   {
    "id": "t19",
