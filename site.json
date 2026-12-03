@@ -1,11 +1,11 @@
 {
  "v": 2,
- "rev": 36,
+ "rev": 37,
  "seq": {
   "t": 35,
   "f": 12,
   "b": 13,
-  "m": 1
+  "m": 2
  },
  "settings": {
   "wa": "34643337073",
@@ -552,6 +552,17 @@
   }
  ],
  "merch": [
+  {
+   "id": "m2",
+   "name": "Spookie Mirror",
+   "price": 30,
+   "sizes": [],
+   "desc": "Engraved mirror with personal design",
+   "status": "available",
+   "imgs": [
+    "img/merch-m2-sgdp5l.jpg"
+   ]
+  },
   {
    "id": "m1",
    "name": "Joikawa Hoodie",
