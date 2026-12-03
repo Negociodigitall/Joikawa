@@ -1,8 +1,8 @@
 {
  "v": 2,
- "rev": 52,
+ "rev": 53,
  "seq": {
-  "t": 47,
+  "t": 48,
   "f": 12,
   "b": 13,
   "m": 2
@@ -54,6 +54,17 @@
   "fbIntro_es": "Cada dibujo de este flashbook es un diseño original que dibujé a mano, en blanco y negro, sobre papel. Ninguno está copiado de internet ni de otros artistas. ¿Quieres uno en tu piel? Escríbeme por WhatsApp."
  },
  "tattoos": [
+  {
+   "id": "t48",
+   "name": "Bojack",
+   "place": "Right Arm",
+   "styles": [
+    "Blackwork",
+    "Illustrative",
+    "Fineline"
+   ],
+   "img": "img/tattoo-t48-tco10t.jpg"
+  },
   {
    "id": "t47",
    "name": "Karambit",
