@@ -1,6 +1,6 @@
 {
  "v": 2,
- "rev": 41,
+ "rev": 42,
  "seq": {
   "t": 39,
   "f": 12,
@@ -57,7 +57,7 @@
   {
    "id": "t39",
    "name": "Wooden Grave",
-   "place": "",
+   "place": "Chest",
    "styles": [
     "Fineline",
     "Realism"
