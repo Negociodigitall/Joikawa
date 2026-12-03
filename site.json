@@ -1,8 +1,8 @@
 {
  "v": 2,
- "rev": 47,
+ "rev": 48,
  "seq": {
-  "t": 42,
+  "t": 43,
   "f": 12,
   "b": 13,
   "m": 2
@@ -54,6 +54,16 @@
   "fbIntro_es": "Cada dibujo de este flashbook es un diseño original que dibujé a mano, en blanco y negro, sobre papel. Ninguno está copiado de internet ni de otros artistas. ¿Quieres uno en tu piel? Escríbeme por WhatsApp."
  },
  "tattoos": [
+  {
+   "id": "t43",
+   "name": "Spikes",
+   "place": "Right leg",
+   "styles": [
+    "Blackwork",
+    "Freehand"
+   ],
+   "img": "img/tattoo-t43-uihq9c.jpg"
+  },
   {
    "id": "t42",
    "name": "Medieval Club",
