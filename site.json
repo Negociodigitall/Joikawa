@@ -1,6 +1,6 @@
 {
  "v": 2,
- "rev": 3,
+ "rev": 4,
  "seq": {
   "t": 20,
   "f": 11,
@@ -199,15 +199,6 @@
     "Japanese"
    ],
    "img": "t16.jpg"
-  },
-  {
-   "id": "t17",
-   "img": "t17.jpg",
-   "name": "Japanese Style",
-   "place": "Left Arm",
-   "styles": [
-    "Blackwork"
-   ]
   },
   {
    "id": "t18",
