@@ -1,8 +1,8 @@
 {
  "v": 2,
- "rev": 26,
+ "rev": 27,
  "seq": {
-  "t": 34,
+  "t": 35,
   "f": 11,
   "b": 1,
   "m": 0
@@ -52,6 +52,17 @@
   "fbIntro_es": "Cada dibujo de este flashbook es un diseño original que dibujé a mano, en blanco y negro, sobre papel. Ninguno está copiado de internet ni de otros artistas. ¿Quieres uno en tu piel? Escríbeme por WhatsApp."
  },
  "tattoos": [
+  {
+   "id": "t35",
+   "name": "Ornament",
+   "place": "Right Arm",
+   "styles": [
+    "Dotwork",
+    "Fineline",
+    "Ornamental"
+   ],
+   "img": "img/tattoo-t35-03nn9f.jpg"
+  },
   {
    "id": "t34",
    "name": "N/A",
