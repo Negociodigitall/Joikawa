@@ -1,8 +1,8 @@
 {
  "v": 2,
- "rev": 49,
+ "rev": 50,
  "seq": {
-  "t": 44,
+  "t": 45,
   "f": 12,
   "b": 13,
   "m": 2
@@ -54,6 +54,15 @@
   "fbIntro_es": "Cada dibujo de este flashbook es un diseño original que dibujé a mano, en blanco y negro, sobre papel. Ninguno está copiado de internet ni de otros artistas. ¿Quieres uno en tu piel? Escríbeme por WhatsApp."
  },
  "tattoos": [
+  {
+   "id": "t45",
+   "name": "Matching tattoos",
+   "place": "Right arms",
+   "styles": [
+    "Blackwork"
+   ],
+   "img": "img/tattoo-t45-9ckpse.jpg"
+  },
   {
    "id": "t44",
    "name": "Flowers",
