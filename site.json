@@ -1,6 +1,6 @@
 {
  "v": 2,
- "rev": 21,
+ "rev": 22,
  "seq": {
   "t": 32,
   "f": 11,
@@ -183,12 +183,13 @@
   },
   {
    "id": "t1",
-   "img": "t1.jpg",
    "name": "Lettering",
    "place": "Waist",
    "styles": [
-    "Lettering"
-   ]
+    "Lettering",
+    "Fineline"
+   ],
+   "img": "t1.jpg"
   },
   {
    "id": "t2",
