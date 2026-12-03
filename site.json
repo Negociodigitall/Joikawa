@@ -1,6 +1,6 @@
 {
  "v": 2,
- "rev": 2,
+ "rev": 3,
  "seq": {
   "t": 20,
   "f": 11,
@@ -136,14 +136,13 @@
   },
   {
    "id": "t10",
-   "img": "t10.jpg",
    "name": "Blackwork",
    "place": "Left Arm",
    "styles": [
-    "Fineline",
     "Blackwork",
     "Realism"
-   ]
+   ],
+   "img": "t10.jpg"
   },
   {
    "id": "t11",
