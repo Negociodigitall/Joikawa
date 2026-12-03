@@ -1,8 +1,8 @@
 {
  "v": 2,
- "rev": 39,
+ "rev": 40,
  "seq": {
-  "t": 37,
+  "t": 38,
   "f": 12,
   "b": 13,
   "m": 2
@@ -54,6 +54,17 @@
   "fbIntro_es": "Cada dibujo de este flashbook es un diseño original que dibujé a mano, en blanco y negro, sobre papel. Ninguno está copiado de internet ni de otros artistas. ¿Quieres uno en tu piel? Escríbeme por WhatsApp."
  },
  "tattoos": [
+  {
+   "id": "t38",
+   "name": "Butterfly",
+   "place": "Chest",
+   "styles": [
+    "Blackwork",
+    "Illustrative",
+    "Realism"
+   ],
+   "img": "img/tattoo-t38-hq1z9n.jpg"
+  },
   {
    "id": "t37",
    "name": "Japanese frog",
