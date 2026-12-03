@@ -1,8 +1,8 @@
 {
  "v": 2,
- "rev": 16,
+ "rev": 17,
  "seq": {
-  "t": 29,
+  "t": 30,
   "f": 11,
   "b": 1,
   "m": 0
@@ -52,6 +52,17 @@
   "fbIntro_es": "Cada dibujo de este flashbook es un diseño original que dibujé a mano, en blanco y negro, sobre papel. Ninguno está copiado de internet ni de otros artistas. ¿Quieres uno en tu piel? Escríbeme por WhatsApp."
  },
  "tattoos": [
+  {
+   "id": "t30",
+   "name": "Oum",
+   "place": "Neck",
+   "styles": [
+    "Fineline",
+    "Color",
+    "Lettering"
+   ],
+   "img": "img/tattoo-t30-f5s66d.jpg"
+  },
   {
    "id": "t29",
    "name": "Star",
