@@ -1,8 +1,8 @@
 {
  "v": 2,
- "rev": 13,
+ "rev": 14,
  "seq": {
-  "t": 26,
+  "t": 27,
   "f": 11,
   "b": 1,
   "m": 0
@@ -52,6 +52,18 @@
   "fbIntro_es": "Cada dibujo de este flashbook es un diseño original que dibujé a mano, en blanco y negro, sobre papel. Ninguno está copiado de internet ni de otros artistas. ¿Quieres uno en tu piel? Escríbeme por WhatsApp."
  },
  "tattoos": [
+  {
+   "id": "t27",
+   "name": "Darkness to light",
+   "place": "Right Arm",
+   "styles": [
+    "Dotwork",
+    "Lettering",
+    "Color",
+    "Illustrative"
+   ],
+   "img": "img/tattoo-t27-iyevs8.jpg"
+  },
   {
    "id": "t26",
    "name": "Black Ornament",
