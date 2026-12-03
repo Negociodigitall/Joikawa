@@ -1,6 +1,6 @@
 {
  "v": 2,
- "rev": 55,
+ "rev": 56,
  "seq": {
   "t": 50,
   "f": 12,
@@ -473,15 +473,6 @@
    "place": "Left Arm",
    "styles": [
     "Lettering"
-   ]
-  },
-  {
-   "id": "t12",
-   "img": "t12.jpg",
-   "name": "Butterfly Blackwork",
-   "place": "Back",
-   "styles": [
-    "Blackwork"
    ]
   },
   {
