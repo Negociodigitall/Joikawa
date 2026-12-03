@@ -1,6 +1,6 @@
 {
  "v": 2,
- "rev": 19,
+ "rev": 20,
  "seq": {
   "t": 32,
   "f": 11,
@@ -58,7 +58,8 @@
    "place": "Left Leg",
    "styles": [
     "Blackwork",
-    "Neotribal"
+    "Neotribal",
+    "Gothic"
    ],
    "img": "img/tattoo-t32-l6vz8l.jpg"
   },
