@@ -1,8 +1,8 @@
 {
  "v": 2,
- "rev": 48,
+ "rev": 49,
  "seq": {
-  "t": 43,
+  "t": 44,
   "f": 12,
   "b": 13,
   "m": 2
@@ -54,6 +54,16 @@
   "fbIntro_es": "Cada dibujo de este flashbook es un diseño original que dibujé a mano, en blanco y negro, sobre papel. Ninguno está copiado de internet ni de otros artistas. ¿Quieres uno en tu piel? Escríbeme por WhatsApp."
  },
  "tattoos": [
+  {
+   "id": "t44",
+   "name": "Flowers",
+   "place": "Chest",
+   "styles": [
+    "Fineline",
+    "Color"
+   ],
+   "img": "img/tattoo-t44-9utvq4.jpg"
+  },
   {
    "id": "t43",
    "name": "Spikes",
