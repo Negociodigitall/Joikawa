@@ -1,8 +1,8 @@
 {
  "v": 2,
- "rev": 25,
+ "rev": 26,
  "seq": {
-  "t": 33,
+  "t": 34,
   "f": 11,
   "b": 1,
   "m": 0
@@ -52,6 +52,18 @@
   "fbIntro_es": "Cada dibujo de este flashbook es un diseño original que dibujé a mano, en blanco y negro, sobre papel. Ninguno está copiado de internet ni de otros artistas. ¿Quieres uno en tu piel? Escríbeme por WhatsApp."
  },
  "tattoos": [
+  {
+   "id": "t34",
+   "name": "N/A",
+   "place": "Left Arm",
+   "styles": [
+    "cybersigilism",
+    "Fineline",
+    "Color",
+    "Gothic"
+   ],
+   "img": "img/tattoo-t34-h9krws.jpg"
+  },
   {
    "id": "t33",
    "name": "Frankenstein girl",
