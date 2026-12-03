@@ -1,8 +1,8 @@
 {
  "v": 2,
- "rev": 42,
+ "rev": 43,
  "seq": {
-  "t": 39,
+  "t": 40,
   "f": 12,
   "b": 13,
   "m": 2
@@ -54,6 +54,16 @@
   "fbIntro_es": "Cada dibujo de este flashbook es un diseño original que dibujé a mano, en blanco y negro, sobre papel. Ninguno está copiado de internet ni de otros artistas. ¿Quieres uno en tu piel? Escríbeme por WhatsApp."
  },
  "tattoos": [
+  {
+   "id": "t40",
+   "name": "John Q",
+   "place": "Left Arm",
+   "styles": [
+    "Blackwork",
+    "Fineline"
+   ],
+   "img": "img/tattoo-t40-004tkm.jpg"
+  },
   {
    "id": "t39",
    "name": "Wooden Grave",
