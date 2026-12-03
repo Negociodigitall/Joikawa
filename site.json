@@ -1,8 +1,8 @@
 {
  "v": 2,
- "rev": 54,
+ "rev": 55,
  "seq": {
-  "t": 49,
+  "t": 50,
   "f": 12,
   "b": 13,
   "m": 2
@@ -54,6 +54,17 @@
   "fbIntro_es": "Cada dibujo de este flashbook es un diseño original que dibujé a mano, en blanco y negro, sobre papel. Ninguno está copiado de internet ni de otros artistas. ¿Quieres uno en tu piel? Escríbeme por WhatsApp."
  },
  "tattoos": [
+  {
+   "id": "t50",
+   "name": "Ornamental sleeve",
+   "place": "Right arm",
+   "styles": [
+    "Gothic",
+    "Illustrative",
+    "Ornamental"
+   ],
+   "img": "img/tattoo-t50-1gve0q.jpg"
+  },
   {
    "id": "t49",
    "name": "Butterflies",
