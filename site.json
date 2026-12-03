@@ -1,6 +1,6 @@
 {
  "v": 2,
- "rev": 30,
+ "rev": 31,
  "seq": {
   "t": 35,
   "f": 11,
@@ -470,15 +470,6 @@
    "price": 120,
    "size": "",
    "desc": "",
-   "status": "open"
-  },
-  {
-   "id": "f11",
-   "img": "f11.jpg",
-   "name": "The Falling Angel Claiming His Crown",
-   "price": 150,
-   "size": "15–20 cm",
-   "desc": "The fallen angel claiming his crown.",
    "status": "open"
   }
  ],
